@@ -126,7 +126,7 @@ public:
         }
 
         sockaddr_in source;
-        int sourceLen = sizeof(source);
+        uint32_t sourceLen = sizeof(source);
 
         int receivedBytes = recvfrom(
             socket_, 
